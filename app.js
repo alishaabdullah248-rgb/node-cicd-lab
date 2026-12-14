@@ -11,7 +11,7 @@ function getStudentInfo() {
 function displayStudent() {
   const student = getStudentInfo();
 
-  console.log('================================');
+  console.log('===============================');
   console.log('     STUDENT MANAGEMENT APP');
   console.log('================================');
   console.log('Student ID:', student.id);
