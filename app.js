@@ -1,28 +1,34 @@
-
-// Student Management Application
-
-console.log("================================");
-console.log("     STUDENT MANAGEMENT APP");
-console.log("================================");
-
-// Student Information
-const student = {
+function getStudentInfo() {
+  return {
     id: 102,
-    name: "Sara Khan",
-    course: "Computer Science",
+    name: 'Sara Khan',
+    course: 'Computer Science',
     semester: 6
-};
-
-// Function to display student information
-function displayStudent(student) {
-    console.log("Student ID: " + student.id);
-    console.log("Student Name: " + student.name);
-    console.log("Course: " + student.course);
-    console.log("Semester: " + student.semester);
+  };
 }
 
-// Display Student Information
-displayStudent(student);
+function displayStudent() {
+  const student = getStudentInfo();
 
-console.log("================================");
-console.log("Application executed successfully!");
+  console.log('================================');
+  console.log('     STUDENT MANAGEMENT APP');
+  console.log('================================');
+  console.log('Student ID:', student.id);
+  console.log('Student Name:', student.name);
+  console.log('Course:', student.course);
+  console.log('Semester:', student.semester);
+  console.log('================================');
+  console.log('Application executed successfully!');
+}
+
+// Export functions so that test file can use them
+module.exports = {
+  getStudentInfo,
+  displayStudent
+};
+
+// Run application only when app.js is executed directly
+if (require.main === module) {
+  displayStudent();
+}
+ executed successfully!");
